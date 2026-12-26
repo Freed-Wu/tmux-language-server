@@ -13,7 +13,7 @@ filetype = "tmux"
 schema = {
     "$id": (
         f"{SOURCE}/blob/main/"
-        f"src/termux_language_server/assets/json/{filetype}.json"
+        f"src/tmux_language_server/assets/json/{filetype}.json"
     ),
     "$schema": "http://json-schema.org/draft-07/schema#",
     "$comment": (
